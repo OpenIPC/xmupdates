@@ -1148,7 +1148,7 @@
             "downloadMenuId": 6,
             "downloadUrl": "https://download.jftech.com/d/MDAwMDE2Mzc=",
             "id": 2283,
-            "name": "IPC_GK7205V300_G6S",
+            "name": " IPC_GK7205V300_G6S.Nat.dss.OnvifS.HIK",
             "usage": "",
             "version": "000699Q3"
         },
@@ -1199,14 +1199,6 @@
             "name": "IPC_XM232_X3-WQ-H_S38_WIFI",
             "usage": "",
             "version": "000A19X0     "
-        },
-        {
-            "downloadMenuId": 6,
-            "downloadUrl": "https://download.jftech.com/d/MDAwMDE4ODM=",
-            "id": 2307,
-            "name": "\nIPC_GK7201V200_G3C_S38\n",
-            "usage": "",
-            "version": "000929ZR"
         },
         {
             "downloadMenuId": 6,
@@ -1322,17 +1314,9 @@
         },
         {
             "downloadMenuId": 6,
-            "downloadUrl": "https://download.jftech.com/d/MDAwMDE4OTc=",
-            "id": 2336,
-            "name": "IPC_GK7206V11_K8.Nat.dss.Onvif",
-            "usage": "",
-            "version": "000B9A0D  "
-        },
-        {
-            "downloadMenuId": 6,
             "downloadUrl": "https://download.jftech.com/d/MDAwMDE4NzI=",
             "id": 2337,
-            "name": "IPC_NT98566_N8H",
+            "name": "IPC_NT98566_N8H.Nat.dss.OnvifS.HIK",
             "usage": "",
             "version": "000749Y1"
         },
@@ -1340,7 +1324,7 @@
             "downloadMenuId": 6,
             "downloadUrl": "https://download.jftech.com/d/MDAwMDE4NzY=",
             "id": 2338,
-            "name": "IPC_NT98566_N8H-LQ",
+            "name": " IPC_NT98566_N8H-LQ.Nat.dss.OnvifS.HIK",
             "usage": "",
             "version": "000749Y2"
         },
@@ -1383,14 +1367,6 @@
             "name": "\nIPC_GK7205V500_G5-LQ.Nat.dss.OnvifS.HIK\n",
             "usage": "",
             "version": "000889SE"
-        },
-        {
-            "downloadMenuId": 6,
-            "downloadUrl": "https://download.jftech.com/d/MDAwMDE4NzM=",
-            "id": 2351,
-            "name": "\nIPC_GK7205V200_G5J_S38\n",
-            "usage": "",
-            "version": "000659ZK"
         },
         {
             "downloadMenuId": 6,
@@ -2273,5 +2249,5 @@
             "version": "000A79WC "
         }
     ],
-    "total": 284
+    "total": 281
 }
