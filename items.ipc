@@ -2247,7 +2247,15 @@
             "name": "IPC_RV1103_LPG-R4C-4GQ-C_4G",
             "usage": "",
             "version": "000A79WC "
+        },
+        {
+            "downloadMenuId": 6,
+            "downloadUrl": "https://download.jftech.com/d/MDAwMDIwNjE=",
+            "id": 3941,
+            "name": "IPC_RV1103_LPG-R4C-4GEQ-BL_4G",
+            "usage": "",
+            "version": "000A7A1B    "
         }
     ],
-    "total": 281
+    "total": 282
 }
