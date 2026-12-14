@@ -9040,6 +9040,40 @@
       }
     ]
   },
+  "3461": {
+    "downloadMenuId": 6,
+    "name": "IPC_XM533W1_X3-WR-B-V2_WIFIATBM6132BS.at6132bs.Nat.dss.OnvifS",
+    "revisions": [
+      {
+        "archived_at": "2026-12-14T20:57:51Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/id3461__000849UF__000849UF.1IPC_XM533W1_X3-WR-B-V2_WIFIATBM6132BS.at6132bs.Nat.dss.OnvifS_V5.00.R02.zip",
+        "downloadUrl": "https://download.jftech.com/d/MDAwMDE3Nzk=",
+        "filename": "id3461__000849UF__000849UF.1IPC_XM533W1_X3-WR-B-V2_WIFIATBM6132BS.at6132bs.Nat.dss.OnvifS_V5.00.R02.zip",
+        "release_tag": "firmware-archive",
+        "sha256": "39c9baa8af3cce3c91bda9c4e382dbed28ed36b18dcfddf4125157e1efd50d1e",
+        "size": 7447438,
+        "version": "000849UF  ",
+        "zip_url": "https://obs-xm-customer.obs.cn-east-2.myhuaweicloud.com/000849UF.1IPC_XM533W1_X3-WR-B-V2_WIFIATBM6132BS.at6132bs.Nat.dss.OnvifS_V5.00.R02.zip"
+      }
+    ]
+  },
+  "3471": {
+    "downloadMenuId": 6,
+    "name": "IPC_XM530V200_LPG-X4-WR_WIFISV32WB0X.sv32wb0x",
+    "revisions": [
+      {
+        "archived_at": "2026-12-14T20:58:01Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/id3471__000807EA__000807EA.1IPC_XM530V200_LPG-X4-WR_WIFISV32WB0X.sv32wb0x.Nat_V5.00.R02.zip",
+        "downloadUrl": "https://download.jftech.com/d/MDAwMDE3ODE=",
+        "filename": "id3471__000807EA__000807EA.1IPC_XM530V200_LPG-X4-WR_WIFISV32WB0X.sv32wb0x.Nat_V5.00.R02.zip",
+        "release_tag": "firmware-archive",
+        "sha256": "ee5f05c61c4403bc1c2b6704b415ea3127b9197ec7a123063d70405f0a8300fb",
+        "size": 9262783,
+        "version": "000807EA",
+        "zip_url": "https://obs-xm-customer.obs.cn-east-2.myhuaweicloud.com/000807EA.1IPC_XM530V200_LPG-X4-WR_WIFISV32WB0X.sv32wb0x.Nat_V5.00.R02.zip"
+      }
+    ]
+  },
   "c168": {
     "name": "IPEYE_6510_IPC_HI3518E_50H10L_S38_V4.02.R12.Nat.OnvifS.20170727_ALL",
     "origin": "cctvsp.ru",
@@ -10144,6 +10178,18 @@
         "size": 6621611,
         "version": "00006531.20171030",
         "zip_url": "https://www.cctvsp.ru/support?task=callelement&format=raw&item_id=176&element=f85c494b-2b32-4109-b8c1-083cca2b7db6&method=download&args[0]=1fca386e812e0a9fcca586d31da211d0"
+      },
+      {
+        "archived_at": "2026-12-14T20:57:45Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/c176__00006531.20171030__IPEYE_6531_IPC_HI3518E_53H13_S38_V4.02.R12.Nat.OnvifS.20171030_ALL.bin",
+        "downloadUrl": "https://www.cctvsp.ru/support?task=callelement&format=raw&item_id=176&element=f85c494b-2b32-4109-b8c1-083cca2b7db6&method=download&args[0]=a46c09294393366c9e0a42d0bfff26bd",
+        "filename": "c176__00006531.20171030__IPEYE_6531_IPC_HI3518E_53H13_S38_V4.02.R12.Nat.OnvifS.20171030_ALL.bin",
+        "published_at": "2019-03-21T00:00:00Z",
+        "release_tag": "firmware-archive",
+        "sha256": "69260f4ad872bc6eeee134258b118f8bb651998badfc0681dfa704d1bdbaa4cf",
+        "size": 6621611,
+        "version": "00006531.20171030",
+        "zip_url": "https://www.cctvsp.ru/support?task=callelement&format=raw&item_id=176&element=f85c494b-2b32-4109-b8c1-083cca2b7db6&method=download&args[0]=a46c09294393366c9e0a42d0bfff26bd"
       }
     ],
     "source": "cctvsp"
@@ -10272,6 +10318,18 @@
         "size": 7363944,
         "version": "00018532.20180312",
         "zip_url": "https://www.cctvsp.ru/support?task=callelement&format=raw&item_id=177&element=f85c494b-2b32-4109-b8c1-083cca2b7db6&method=download&args[0]=c06273cdccf66d201157393db39b242f"
+      },
+      {
+        "archived_at": "2026-12-14T20:57:54Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/c177__00018532.20180312__IPEYE_18532_IPC_HI3516CV200_53H20L_S38_V4.02.R12.Nat.OnvifS.20171010_ALL_ZL.bin",
+        "downloadUrl": "https://www.cctvsp.ru/support?task=callelement&format=raw&item_id=177&element=f85c494b-2b32-4109-b8c1-083cca2b7db6&method=download&args[0]=d549c21f8bfc410843973e1671cb0a24",
+        "filename": "c177__00018532.20180312__IPEYE_18532_IPC_HI3516CV200_53H20L_S38_V4.02.R12.Nat.OnvifS.20171010_ALL_ZL.bin",
+        "published_at": "2019-03-21T00:00:00Z",
+        "release_tag": "firmware-archive",
+        "sha256": "1ea69d9106c7e36f96b4f6868f35e72a8cc816b43db0cbe9503de3fa63034259",
+        "size": 7363944,
+        "version": "00018532.20180312",
+        "zip_url": "https://www.cctvsp.ru/support?task=callelement&format=raw&item_id=177&element=f85c494b-2b32-4109-b8c1-083cca2b7db6&method=download&args[0]=d549c21f8bfc410843973e1671cb0a24"
       }
     ],
     "source": "cctvsp"
@@ -10400,6 +10458,18 @@
         "size": 8363392,
         "version": "00031520.20181126",
         "zip_url": "https://www.cctvsp.ru/support?task=callelement&format=raw&item_id=178&element=f85c494b-2b32-4109-b8c1-083cca2b7db6&method=download&args[0]=bd09548396ca015f50007d9d216034e7"
+      },
+      {
+        "archived_at": "2026-12-14T20:58:03Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/c178__00031520.20181126__IPEYE_31520_IPC_HI3516CV300_50H20L_AE_V4.03.R12.Nat.OnvifS.HIK.20181126_ALL.bin",
+        "downloadUrl": "https://www.cctvsp.ru/support?task=callelement&format=raw&item_id=178&element=f85c494b-2b32-4109-b8c1-083cca2b7db6&method=download&args[0]=2f29eed71cf51749b26d5d9581ba40d5",
+        "filename": "c178__00031520.20181126__IPEYE_31520_IPC_HI3516CV300_50H20L_AE_V4.03.R12.Nat.OnvifS.HIK.20181126_ALL.bin",
+        "published_at": "2019-03-21T00:00:00Z",
+        "release_tag": "firmware-archive",
+        "sha256": "49baeb96101fba4d4d186d7bd8ad285a2c242a007cdc635af32fa7e9164241c6",
+        "size": 8363392,
+        "version": "00031520.20181126",
+        "zip_url": "https://www.cctvsp.ru/support?task=callelement&format=raw&item_id=178&element=f85c494b-2b32-4109-b8c1-083cca2b7db6&method=download&args[0]=2f29eed71cf51749b26d5d9581ba40d5"
       }
     ],
     "source": "cctvsp"
