@@ -9295,6 +9295,91 @@
       }
     ]
   },
+  "3611": {
+    "downloadMenuId": 6,
+    "name": "IPC_RV1106_R5-WQ_WIFI.at6062u.Nat.OnvifS",
+    "revisions": [
+      {
+        "archived_at": "2026-12-22T12:41:28Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/id3611__000A39W6__000A39W6.1IPC_RV1106_R5-WQ_WIFI.at6062u.Nat.OnvifS_V5.01.R02.zip",
+        "downloadUrl": "https://download.jftech.com/d/MDAwMDE4MTE=",
+        "filename": "id3611__000A39W6__000A39W6.1IPC_RV1106_R5-WQ_WIFI.at6062u.Nat.OnvifS_V5.01.R02.zip",
+        "release_tag": "firmware-archive",
+        "sha256": "2b73ccb83957f05d921a1ca87efdbea4f7a58f46ca5917256070ca583dff5930",
+        "size": 12303422,
+        "version": "000A39W6 ",
+        "zip_url": "https://obs-xm-customer.obs.cn-east-2.myhuaweicloud.com/000A39W6.1IPC_RV1106_R5-WQ_WIFI.at6062u.Nat.OnvifS_V5.01.R02.zip"
+      }
+    ]
+  },
+  "3621": {
+    "downloadMenuId": 6,
+    "name": "IPC_LITEOS_GK7202V300_LPG-G4-4GQEU_S38_4G",
+    "revisions": [
+      {
+        "archived_at": "2026-12-22T12:41:34Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/id3621__000729MQ__000729MQ.1XMJP_IPC_LITEOS_GK7202V300_LPG-G4-4GQEU_S38_4G_V1.01.LITEOS.R01.zip",
+        "downloadUrl": "https://download.jftech.com/d/MDAwMDE4MTY=",
+        "filename": "id3621__000729MQ__000729MQ.1XMJP_IPC_LITEOS_GK7202V300_LPG-G4-4GQEU_S38_4G_V1.01.LITEOS.R01.zip",
+        "release_tag": "firmware-archive",
+        "sha256": "8f4fe36e59a69c9027e5365e7370f7ac6e839e3e6659478c2b4d86bf07f5ad89",
+        "size": 6259481,
+        "version": "000729MQ ",
+        "zip_url": "https://obs-xm-customer.obs.cn-east-2.myhuaweicloud.com/000729MQ.1XMJP_IPC_LITEOS_GK7202V300_LPG-G4-4GQEU_S38_4G_V1.01.LITEOS.R01.zip"
+      }
+    ]
+  },
+  "3631": {
+    "downloadMenuId": 6,
+    "name": "IPC_RV1106G2_LPG-R4C-WEQ_WIFI.ws3853v",
+    "revisions": [
+      {
+        "archived_at": "2026-12-22T12:41:50Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/id3631__000A29V3__000A29V3.1IPC_RV1106G2_LPG-R4C-WEQ_WIFI.ws3853v.Nat_V5.01.R02.zip",
+        "downloadUrl": "https://download.jftech.com/d/MDAwMDE4MTk=",
+        "filename": "id3631__000A29V3__000A29V3.1IPC_RV1106G2_LPG-R4C-WEQ_WIFI.ws3853v.Nat_V5.01.R02.zip",
+        "release_tag": "firmware-archive",
+        "sha256": "b12896fa21a9a25581d7264be9a0a1fc117946e7286e3e487af5139096cf0c6d",
+        "size": 13135639,
+        "version": "000A29V3 ",
+        "zip_url": "https://obs-xm-customer.obs.cn-east-2.myhuaweicloud.com/000A29V3.1IPC_RV1106G2_LPG-R4C-WEQ_WIFI.ws3853v.Nat_V5.01.R02.zip"
+      }
+    ]
+  },
+  "3641": {
+    "downloadMenuId": 6,
+    "name": "IPC_RV1106G2_LPG-R4C-WQ_WIFI.ws3853v",
+    "revisions": [
+      {
+        "archived_at": "2026-12-22T12:41:59Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/id3641__000A29V2__000A29V2.1IPC_RV1106G2_LPG-R4C-WQ_WIFI.ws3853v.Nat_V5.01.R02.zip",
+        "downloadUrl": "https://download.jftech.com/d/MDAwMDE4MjI=",
+        "filename": "id3641__000A29V2__000A29V2.1IPC_RV1106G2_LPG-R4C-WQ_WIFI.ws3853v.Nat_V5.01.R02.zip",
+        "release_tag": "firmware-archive",
+        "sha256": "a22af7b02cf0e1fd50cb86912f4409e97ea5ea9da0bd19a10a35a909e56a4393",
+        "size": 13071580,
+        "version": "\t000A29V2 ",
+        "zip_url": "https://obs-xm-customer.obs.cn-east-2.myhuaweicloud.com/000A29V2.1IPC_RV1106G2_LPG-R4C-WQ_WIFI.ws3853v.Nat_V5.01.R02.zip"
+      }
+    ]
+  },
+  "3651": {
+    "downloadMenuId": 6,
+    "name": "IPC_XM535D1_X4-4GE2Q",
+    "revisions": [
+      {
+        "archived_at": "2026-12-22T12:42:06Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/id3651__000A09WN__000A09WN.1IPC_XM535D1_X4-4GE2Q.Nat_V5.00.R02.zip",
+        "downloadUrl": "https://download.jftech.com/d/MDAwMDE4MzY=",
+        "filename": "id3651__000A09WN__000A09WN.1IPC_XM535D1_X4-4GE2Q.Nat_V5.00.R02.zip",
+        "release_tag": "firmware-archive",
+        "sha256": "5735c8566699386608079a31269bf57b3dfffcfd27ccc818b2e81886287426ef",
+        "size": 6300171,
+        "version": "000A09WN  ",
+        "zip_url": "https://obs-xm-customer.obs.cn-east-2.myhuaweicloud.com/000A09WN.1IPC_XM535D1_X4-4GE2Q.Nat_V5.00.R02.zip"
+      }
+    ]
+  },
   "c168": {
     "name": "IPEYE_6510_IPC_HI3518E_50H10L_S38_V4.02.R12.Nat.OnvifS.20170727_ALL",
     "origin": "cctvsp.ru",
