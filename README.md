@@ -132,10 +132,11 @@ A revision may hold `repaired`: the vendor's file was broken as published and
 
 cctvsp entries (`c<id>`) carry `"source": "cctvsp"`, `"origin": "cctvsp.ru"`
 and `page` (the file's page there); their `name` is the file name without its
-extension, each revision's `downloadUrl` is the seller's download link (its
-hash changes when the file does, which makes a new revision), its version is
+extension, each revision's `downloadUrl` is the seller's download link as it
+was when archived (these links expire, so use `asset_url`), its version is
 `<device ID>.<the page's version>`, and `published_at` is the page's
-"Обновлено" date.
+"Обновлено" date. A new version, date or file name makes a new revision; the
+link doesn't, because it differs on every refresh.
 
 When a landing page appears in both sources, the catalog row wins and the
 portal row is not archived separately. Known limitations: if the content
@@ -177,7 +178,8 @@ runs every Monday and:
 
 1. Refreshes `items.ipc` / `items.dvr` / `items.portal` / `items.cctvsp` and commits any diff.
 2. Walks the catalog and portal lists for rows whose `(key, downloadUrl)` is
-   not yet in `archive/index.json`, downloads the ZIP, uploads it to the
+   not yet in `archive/index.json` (cctvsp rows are compared by version, date
+   and file name), downloads the ZIP, uploads it to the
    rolling `firmware-archive` GitHub Release, and appends a revision to the
    index. Catalog, portal and cctvsp rows are interleaved within each run.
 

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Download firmwares listed in items.ipc / items.dvr / items.portal that aren't yet archived.
 
-For each row whose (key, downloadUrl) has not been seen before:
+For each row whose (key, downloadUrl) has not been seen before (cctvsp.ru rows
+are compared by version, date and file name instead, see cctvsp_seen()):
   1. Fetch the XM030 landing page (TLS verify disabled — vendor cert is expired).
   2. Parse out the OBS ZIP URL.
   3. Download the ZIP, compute sha256.
@@ -58,6 +59,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import urllib3
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
@@ -90,6 +92,8 @@ SAFE_NAME_RE = re.compile(r"[^A-Za-z0-9._-]+")
 # Some portal rows prefix toAddress with a circled digit ("①https://...").
 LANDING_URL_RE = re.compile(r"https?://\S+")
 INDEX_SECTIONS = ("revisions", "unavailable", "data_errors")
+# Waits before asking GitHub for the release's asset list again.
+ASSET_LIST_RETRY_DELAYS = (5, 15, 45)
 OFFLINE_MARKERS = ("文件已过期下线", "The file has expired")
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
@@ -181,8 +185,8 @@ def cctvsp_items():
             # The device ID first, as the vendor's versions have it: the push
             # reads it from the version's first eight characters.
             "version": f"{row['device_id']}.{(row.get('version') or row.get('updated') or '0').strip()}",
-            # The download link, not the page: its hash changes with the file,
-            # so a replaced build becomes a new revision.
+            # The download link. Its hash expires and differs on every
+            # refresh, so it can't tell a new build: see cctvsp_seen().
             "landing": (row.get("downloadUrl") or "").strip(),
             "filename": filename,
             "published": row.get("updated"),
@@ -227,7 +231,7 @@ def pending_items(index, catalog, portal, cctvsp=()):
         taken.add(lkey)
         pending_portal.append(item)
 
-    pending_cctvsp = [i for i in cctvsp if i["landing"] and not revision_seen(index, i["key"], i["landing"])]
+    pending_cctvsp = [i for i in cctvsp if i["landing"] and not cctvsp_seen(index, i)]
 
     # Round-robin, so rows that keep failing on one side can't starve the others.
     return [i for group in itertools.zip_longest(pending_catalog, pending_portal, pending_cctvsp)
@@ -264,6 +268,30 @@ def revision_seen(index, rid, download_url):
     for section in INDEX_SECTIONS:
         if any(landing_key(r.get("downloadUrl")) == key for r in entry.get(section, [])):
             return True
+    return False
+
+
+def published_at(item):
+    """When the seller says it published the build (cctvsp.ru's "Обновлено")."""
+    return item["published"] + "T00:00:00Z" if item.get("published") else None
+
+
+def cctvsp_seen(index, item):
+    """Whether a cctvsp.ru row's build is in the index already.
+
+    Its download link differs on every refresh, so the build is told by what
+    its page says: version, date and file name. A file swapped with all three
+    left alone goes unnoticed.
+    """
+    entry = index.get(item["key"], {})
+    suffix = "__" + safe_token(item["filename"])
+    for section in INDEX_SECTIONS:
+        for r in entry.get(section, []):
+            if r.get("version") != item["version"] or r.get("published_at") != published_at(item):
+                continue
+            # Only revisions have a filename: the asset's, which ends in the seller's.
+            if "filename" not in r or r["filename"].endswith(suffix):
+                return True
     return False
 
 
@@ -330,6 +358,10 @@ def download_zip(url, dest, hosts=None):
         if r.status_code in (404, 410):
             raise FirmwareUnavailable(f"CDN returned {r.status_code} for {url}")
         r.raise_for_status()
+        if hosts is not None and r.headers.get("Content-Type", "").lower().startswith("text/"):
+            # cctvsp.ru answers an expired link with 200 and a page saying
+            # "Неправильный файл!". The next refresh brings a fresh link.
+            raise RuntimeError(f"{url} returned a page, not a file; has the link expired?")
         with dest.open("wb") as f:
             for chunk in r.iter_content(chunk_size=1 << 16):
                 if not chunk:
@@ -392,10 +424,16 @@ def ensure_release_exists():
 
 def existing_release_assets():
     """Map asset name -> sha256 hex digest ("" if GitHub reports none)."""
-    res = gh(
-        "release", "view", RELEASE_TAG, "--json", "assets",
-        check=False, capture=True,
-    )
+    # GitHub has answered "release not found" for a release that was there.
+    for delay in (*ASSET_LIST_RETRY_DELAYS, None):
+        res = gh(
+            "release", "view", RELEASE_TAG, "--json", "assets",
+            check=False, capture=True,
+        )
+        if res.returncode == 0 or delay is None:
+            break
+        print(f"cannot list {RELEASE_TAG} assets ({res.stderr.strip()}); retrying in {delay}s", file=sys.stderr)
+        time.sleep(delay)
     if res.returncode != 0:
         # Without the list we can't tell a free name from someone else's binary.
         raise RuntimeError(f"cannot list {RELEASE_TAG} assets: {res.stderr.strip()}")
@@ -507,12 +545,17 @@ def main():
                 commit_and_push(since_commit)
                 since_commit = 0
 
+    def dated(item, record):
+        if item.get("published"):
+            record["published_at"] = published_at(item)
+        return record
+
     def record_unavailable(item):
-        entry_for(item).setdefault("unavailable", []).append({
+        entry_for(item).setdefault("unavailable", []).append(dated(item, {
             "version": item["version"],
             "downloadUrl": item["landing"],
             "checked_at": now(),
-        })
+        }))
         maybe_commit()
 
     for item in pending:
@@ -539,12 +582,12 @@ def main():
                 continue
             except CatalogDataError as e:
                 print(f"  catalog data error ({e}); recording in index.")
-                entry_for(item).setdefault("data_errors", []).append({
+                entry_for(item).setdefault("data_errors", []).append(dated(item, {
                     "version": version,
                     "downloadUrl": landing,
                     "reason": str(e),
                     "checked_at": now(),
-                })
+                }))
                 maybe_commit()
                 data_error_count += 1
                 continue
@@ -581,7 +624,7 @@ def main():
                 unavailable_count += 1
                 continue
 
-            revision = {
+            revision = dated(item, {
                 "version": version,
                 "downloadUrl": landing,
                 "filename": asset_name,
@@ -591,10 +634,7 @@ def main():
                 "asset_url": asset_url(slug, asset_name),
                 "zip_url": obs_url,
                 "archived_at": now(),
-            }
-            if item.get("published"):
-                # When the seller says it published the build (cctvsp.ru's "Обновлено").
-                revision["published_at"] = item["published"] + "T00:00:00Z"
+            })
             entry_for(item).setdefault("revisions", []).append(revision)
             save_index(index)
             successes += 1
