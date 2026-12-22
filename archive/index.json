@@ -9210,6 +9210,91 @@
       }
     ]
   },
+  "3561": {
+    "downloadMenuId": 6,
+    "name": "IPC_XM535D1_X4C-WER-A_WIFISSV6158M.6158M.Nat.OnvifS",
+    "revisions": [
+      {
+        "archived_at": "2026-12-22T12:40:47Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/id3561__000A0802__000A0802.1IPC_XM535D1_X4C-WER-A_WIFISSV6158M.6158M.Nat.OnvifS_V5.00.R02.zip",
+        "downloadUrl": "https://download.jftech.com/d/MDAwMDE3OTc=",
+        "filename": "id3561__000A0802__000A0802.1IPC_XM535D1_X4C-WER-A_WIFISSV6158M.6158M.Nat.OnvifS_V5.00.R02.zip",
+        "release_tag": "firmware-archive",
+        "sha256": "b4e47c86926f1d00999ca9f049ae3160099a98a97ac14b0ddca7fc75eb29abf1",
+        "size": 7636896,
+        "version": "000A0802 ",
+        "zip_url": "https://obs-xm-customer.obs.cn-east-2.myhuaweicloud.com/000A0802.1IPC_XM535D1_X4C-WER-A_WIFISSV6158M.6158M.Nat.OnvifS_V5.00.R02.zip"
+      }
+    ]
+  },
+  "3571": {
+    "downloadMenuId": 6,
+    "name": " IPC_AX620E_A5.Nat.dss.OnvifS.HIK",
+    "revisions": [
+      {
+        "archived_at": "2026-12-22T12:40:54Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/id3571__000979TT__000979TT.1IPC_AX620E_A5.Nat.dss.OnvifS.HIK_V5.00.R02.zip",
+        "downloadUrl": "https://download.jftech.com/d/MDAwMDE3OTg=",
+        "filename": "id3571__000979TT__000979TT.1IPC_AX620E_A5.Nat.dss.OnvifS.HIK_V5.00.R02.zip",
+        "release_tag": "firmware-archive",
+        "sha256": "6ee3cbbe6b9d826330a38e9777610ebe63cc48f50ac3e3ee9a4f2662583e4b5d",
+        "size": 13425707,
+        "version": "000979TT ",
+        "zip_url": "https://obs-xm-customer.obs.cn-east-2.myhuaweicloud.com/000979TT.1IPC_AX620E_A5.Nat.dss.OnvifS.HIK_V5.00.R02.zip"
+      }
+    ]
+  },
+  "3581": {
+    "downloadMenuId": 6,
+    "name": "IPC_XM530V200_X3S-WQ-BL_WIFIATBM6012BX_TB.at6012bx.Nat.dss.OnvifS",
+    "revisions": [
+      {
+        "archived_at": "2026-12-22T12:41:01Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/id3581__000809UY__000809UY.1IPC_XM530V200_X3S-WQ-BL_WIFIATBM6012BX_TB.at6012bx.Nat.dss.OnvifS_V5.01.R02.zip",
+        "downloadUrl": "https://download.jftech.com/d/MDAwMDE3OTk=",
+        "filename": "id3581__000809UY__000809UY.1IPC_XM530V200_X3S-WQ-BL_WIFIATBM6012BX_TB.at6012bx.Nat.dss.OnvifS_V5.01.R02.zip",
+        "release_tag": "firmware-archive",
+        "sha256": "ead245d1fd6d5caff81ec236eace374330fe1032eafffc81097c3f3680c94ceb",
+        "size": 7466750,
+        "version": "000809UY",
+        "zip_url": "https://obs-xm-customer.obs.cn-east-2.myhuaweicloud.com/000809UY.1IPC_XM530V200_X3S-WQ-BL_WIFIATBM6012BX_TB.at6012bx.Nat.dss.OnvifS_V5.01.R02.zip"
+      }
+    ]
+  },
+  "3591": {
+    "downloadMenuId": 6,
+    "name": "IPC_RV1106G2_LPG-R4-4GQ_4G",
+    "revisions": [
+      {
+        "archived_at": "2026-12-22T12:41:10Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/id3591__000A29UU__000A29UU.1IPC_RV1106G2_LPG-R4-4GQ_4G.Nat_V5.02.R02.zip",
+        "downloadUrl": "https://download.jftech.com/d/MDAwMDE4MDI=",
+        "filename": "id3591__000A29UU__000A29UU.1IPC_RV1106G2_LPG-R4-4GQ_4G.Nat_V5.02.R02.zip",
+        "release_tag": "firmware-archive",
+        "sha256": "a3024846079bbe5f9eafaec2e670394b5a694194a4cd5148b45e6e8a5aa51514",
+        "size": 12508878,
+        "version": "000A29UU ",
+        "zip_url": "https://obs-xm-customer.obs.cn-east-2.myhuaweicloud.com/000A29UU.1IPC_RV1106G2_LPG-R4-4GQ_4G.Nat_V5.02.R02.zip"
+      }
+    ]
+  },
+  "3601": {
+    "downloadMenuId": 6,
+    "name": "IPC_AX620E_A5-4G_4G.Nat.dss.OnvifS.HIK",
+    "revisions": [
+      {
+        "archived_at": "2026-12-22T12:41:18Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/id3601__000979VM__000979VM.1IPC_AX620E_A5-4G_4G.Nat.dss.OnvifS.HIK_V1.00.T01.zip",
+        "downloadUrl": "https://download.jftech.com/d/MDAwMDE4MDM=",
+        "filename": "id3601__000979VM__000979VM.1IPC_AX620E_A5-4G_4G.Nat.dss.OnvifS.HIK_V1.00.T01.zip",
+        "release_tag": "firmware-archive",
+        "sha256": "e9a9bb636c21aead7bcfc49412940b142e37a7a48a593643e1e7d50ddbc6e0d2",
+        "size": 13801771,
+        "version": "000979VM   ",
+        "zip_url": "https://obs-xm-customer.obs.cn-east-2.myhuaweicloud.com/000979VM.1IPC_AX620E_A5-4G_4G.Nat.dss.OnvifS.HIK_V1.00.T01.zip"
+      }
+    ]
+  },
   "c168": {
     "name": "IPEYE_6510_IPC_HI3518E_50H10L_S38_V4.02.R12.Nat.OnvifS.20170727_ALL",
     "origin": "cctvsp.ru",
