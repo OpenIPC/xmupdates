@@ -9125,6 +9125,91 @@
       }
     ]
   },
+  "3511": {
+    "downloadMenuId": 6,
+    "name": "IPC_GK7201V200_G3-WQ-S_S38_WIFI.at6012bx.Nat.dss.OnvifS",
+    "revisions": [
+      {
+        "archived_at": "2026-12-22T12:40:01Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/id3511__000929TR__000929TR.1IPC_GK7201V200_G3-WQ-S_S38_WIFI.at6012bx.Nat.dss.OnvifS_V5.02.R02.zip",
+        "downloadUrl": "https://download.jftech.com/d/MDAwMDE3ODk=",
+        "filename": "id3511__000929TR__000929TR.1IPC_GK7201V200_G3-WQ-S_S38_WIFI.at6012bx.Nat.dss.OnvifS_V5.02.R02.zip",
+        "release_tag": "firmware-archive",
+        "sha256": "6bdd3afa1c0747e42e9a6d3ea3b31deaa7041059082f4ea2db8431a16ead7ad5",
+        "size": 7585856,
+        "version": "000929TR ",
+        "zip_url": "https://obs-xm-customer.obs.cn-east-2.myhuaweicloud.com/000929TR.1IPC_GK7201V200_G3-WQ-S_S38_WIFI.at6012bx.Nat.dss.OnvifS_V5.02.R02.zip"
+      }
+    ]
+  },
+  "3521": {
+    "downloadMenuId": 6,
+    "name": "IPC_GK7202V300_G3-WRD-BL_S38.at6012bx",
+    "revisions": [
+      {
+        "archived_at": "2026-12-22T12:40:09Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/id3521__000759UN__000759UN.1IPC_GK7202V300_G3-WRD-BL_S38.at6012bx.Nat.dss_V5.00.R02.zip",
+        "downloadUrl": "https://download.jftech.com/d/MDAwMDE3OTA=",
+        "filename": "id3521__000759UN__000759UN.1IPC_GK7202V300_G3-WRD-BL_S38.at6012bx.Nat.dss_V5.00.R02.zip",
+        "release_tag": "firmware-archive",
+        "sha256": "dc589e493e08cccafd7f9be6d590e1f80022e2c5d6bf72d81aa76edd2561aa49",
+        "size": 7884807,
+        "version": "\t000759UN  ",
+        "zip_url": "https://obs-xm-customer.obs.cn-east-2.myhuaweicloud.com/000759UN.1IPC_GK7202V300_G3-WRD-BL_S38.at6012bx.Nat.dss_V5.00.R02.zip"
+      }
+    ]
+  },
+  "3531": {
+    "downloadMenuId": 6,
+    "name": "IPC_XM530V200_X6-WEQ-V2_WIFIATBM6132BS.at6132bs.Nat.dss.OnvifS",
+    "revisions": [
+      {
+        "archived_at": "2026-12-22T12:40:17Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/id3531__000809V1__000809V1.1IPC_XM530V200_X6-WEQ-V2_WIFIATBM6132BS.at6132bs.Nat.dss.OnvifS_V5.11.R02.zip",
+        "downloadUrl": "https://download.jftech.com/d/MDAwMDE3OTE=",
+        "filename": "id3531__000809V1__000809V1.1IPC_XM530V200_X6-WEQ-V2_WIFIATBM6132BS.at6132bs.Nat.dss.OnvifS_V5.11.R02.zip",
+        "release_tag": "firmware-archive",
+        "sha256": "565202dbbf2b9b76869a30191dfff0928e6000ebf169c08bac551b41cf872cc6",
+        "size": 7465850,
+        "version": "000809V1   ",
+        "zip_url": "https://obs-xm-customer.obs.cn-east-2.myhuaweicloud.com/000809V1.1IPC_XM530V200_X6-WEQ-V2_WIFIATBM6132BS.at6132bs.Nat.dss.OnvifS_V5.11.R02.zip"
+      }
+    ]
+  },
+  "3541": {
+    "downloadMenuId": 6,
+    "name": "IPC_GK7202V300_LPG-G5-WQ_WIFI.sv32wb0x",
+    "revisions": [
+      {
+        "archived_at": "2026-12-22T12:40:32Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/id3541__000779SU__000779SU.1IPC_GK7202V300_LPG-G5-WQ_WIFI.sv32wb0x.Nat_V5.00.R02.zip",
+        "downloadUrl": "https://download.jftech.com/d/MDAwMDE3OTM=",
+        "filename": "id3541__000779SU__000779SU.1IPC_GK7202V300_LPG-G5-WQ_WIFI.sv32wb0x.Nat_V5.00.R02.zip",
+        "release_tag": "firmware-archive",
+        "sha256": "597540387208fdfef3b65a17eacdd7d14a62674b26cb134e76352f7acca52718",
+        "size": 41300883,
+        "version": "000779SU ",
+        "zip_url": "https://obs-xm-customer.obs.cn-east-2.myhuaweicloud.com/000779SU.1IPC_GK7202V300_LPG-G5-WQ_WIFI.sv32wb0x.Nat_V5.00.R02.zip"
+      }
+    ]
+  },
+  "3551": {
+    "downloadMenuId": 6,
+    "name": "IPC_XM533W1_X4C-WQ-B_WIFISSV6158M_TB.6158M.Nat.OnvifS",
+    "revisions": [
+      {
+        "archived_at": "2026-12-22T12:40:39Z",
+        "asset_url": "https://github.com/OpenIPC/xmupdates/releases/download/firmware-archive/id3551__000849W2__000849W2.1IPC_XM533W1_X4C-WQ-B_WIFISSV6158M_TB.6158M.Nat.OnvifS_V5.00.R02.zip",
+        "downloadUrl": "https://download.jftech.com/d/MDAwMDE3OTY=",
+        "filename": "id3551__000849W2__000849W2.1IPC_XM533W1_X4C-WQ-B_WIFISSV6158M_TB.6158M.Nat.OnvifS_V5.00.R02.zip",
+        "release_tag": "firmware-archive",
+        "sha256": "7d76c74b4880f0019324249efa16dbf0b7e7156e260352ba6089fda25a73b4d4",
+        "size": 7523244,
+        "version": "000849W2",
+        "zip_url": "https://obs-xm-customer.obs.cn-east-2.myhuaweicloud.com/000849W2.1IPC_XM533W1_X4C-WQ-B_WIFISSV6158M_TB.6158M.Nat.OnvifS_V5.00.R02.zip"
+      }
+    ]
+  },
   "c168": {
     "name": "IPEYE_6510_IPC_HI3518E_50H10L_S38_V4.02.R12.Nat.OnvifS.20170727_ALL",
     "origin": "cctvsp.ru",
